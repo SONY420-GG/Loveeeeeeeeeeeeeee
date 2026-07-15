@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ถึงคนที่ใจฉันเลือก</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="music-btn" aria-pressed="false">
+  <span class="note-icon" aria-hidden="true">♪</span>
+  <span id="music-label">เปิดเพลง</span>
+</button>
+
+<div id="stage">
+  <div class="eyebrow">ถึง</div>
+  <h1 class="title">ที่รักของฉัน</h1>
+  <p class="subtitle">กดที่หัวใจ แล้วจะรู้ว่าใจฉันคิดอะไรอยู่</p>
+
+  <div id="heart-wrap"></div>
+
+  <p class="hint">แตะหัวใจตรงกลางนะ 💗</p>
+
+  <footer class="note">
+    เว็บนี้แก้ชื่อและข้อความบอกรักได้ที่ตัวแปร CONFIG ใน script.js — เปลี่ยนเป็นชื่อคนรักและคำที่อยากบอกได้เลยค่ะ
+  </footer>
+</div>
+
+<div id="letter-overlay" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+  <div id="letter-card">
+    <button id="close-letter" aria-label="ปิด">✕</button>
+    <h2 id="letter-title">ถึงที่รัก,</h2>
+    <p>ไม่รู้จะเริ่มยังไงดี รู้แค่ว่าตั้งแต่มีเธอ วันธรรมดา ๆ มันก็ไม่ธรรมดาอีกต่อไป</p>
+    <p>ขอบคุณที่อยู่ตรงนี้ ขอบคุณที่เป็นเธอ และขอบคุณที่ให้ใจฉันได้พักที่เธอเสมอ</p>
+    <p>อยากให้รู้ไว้ว่า... ไม่ว่าจะไกลแค่ไหน ใจฉันก็ยังคิดถึงเธอเป็นอันดับแรกเสมอ</p>
+    <div class="signoff">รักเธอมากนะ 💗</div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
